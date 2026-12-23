@@ -1,0 +1,51 @@
+{
+  "module_id": "M11",
+  "canonical_name": "T/V Somatic Routing & Sensory Experience Architecture",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "T/V Somatic Route Ontology",
+      "responsibility": "The purpose and responsibilities of sensory routing."
+    },
+    {
+      "name": "T-Code Registry",
+      "responsibility": "Canonical tactile/experiential route definitions."
+    },
+    {
+      "name": "V-Code Registry",
+      "responsibility": "Canonical visual/sensory route definitions."
+    },
+    {
+      "name": "T × V Pairings",
+      "responsibility": "Compatible somatic route combinations."
+    },
+    {
+      "name": "Mode Modifiers",
+      "responsibility": "Adjustments according to the intended experience."
+    },
+    {
+      "name": "Beat-Level Somatic Mapping",
+      "responsibility": "Connecting sensory routes to individual narrative moments."
+    },
+    {
+      "name": "SFL Production Directives",
+      "responsibility": "Translating approved sensory intent into permissible operations."
+    },
+    {
+      "name": "Contraindications &amp; Validation",
+      "responsibility": "Incompatible routes, excessive stimulation and sensory coherence."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

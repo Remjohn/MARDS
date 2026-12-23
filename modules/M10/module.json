@@ -1,0 +1,51 @@
+{
+  "module_id": "M10",
+  "canonical_name": "Activative Visual Narrative Engine",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Visual Pattern Matching",
+      "responsibility": "The familiar lived reality that establishes recognition."
+    },
+    {
+      "name": "Semantic Rupture &amp; Pattern Interrupts",
+      "responsibility": "The meaningful deviation that creates a reason to reconsider."
+    },
+    {
+      "name": "Viewer Role Progression",
+      "responsibility": "How the viewer's role develops across visual beats."
+    },
+    {
+      "name": "Six-State Visual Sequence",
+      "responsibility": "Stimulation, captivation, prediction, payoff, affinity and anticipation."
+    },
+    {
+      "name": "Beat Timing &amp; Source Alignment",
+      "responsibility": "Connecting narrative beats to real footage and timestamps."
+    },
+    {
+      "name": "Visual Attention Progression",
+      "responsibility": "Selecting operators appropriate to each beat."
+    },
+    {
+      "name": "Payoff, Affinity &amp; Participation",
+      "responsibility": "Proof, human reaction and the activative call."
+    },
+    {
+      "name": "VisualNarrativeProgram",
+      "responsibility": "Typed narrative sequence, requirements and failure conditions."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

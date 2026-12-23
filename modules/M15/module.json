@@ -1,0 +1,51 @@
+{
+  "module_id": "M15",
+  "canonical_name": "SFL: Subliminal Function & Sensory Production Operator Registry",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Canonical Function Inventory",
+      "responsibility": "The broader function catalogue and stable identifiers."
+    },
+    {
+      "name": "Function Family Taxonomy",
+      "responsibility": "Reconciliation of the documented family classifications."
+    },
+    {
+      "name": "Operator Purpose",
+      "responsibility": "What each function is designed to accomplish."
+    },
+    {
+      "name": "Preconditions &amp; Compatibility",
+      "responsibility": "When a function is allowed."
+    },
+    {
+      "name": "Allowed Production Operations",
+      "responsibility": "Permitted sensory and compositional actions."
+    },
+    {
+      "name": "Contraindications &amp; Hard Negatives",
+      "responsibility": "When an operation must not be used."
+    },
+    {
+      "name": "Cross-System Compatibility",
+      "responsibility": "CS, SDA, T/V, Visual Operators and Scene Templates."
+    },
+    {
+      "name": "CAP-SFL Execution Contract",
+      "responsibility": "Selection, parameterization, execution and validation."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

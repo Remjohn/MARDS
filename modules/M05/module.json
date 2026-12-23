@@ -1,0 +1,51 @@
+{
+  "module_id": "M05",
+  "canonical_name": "Matrix of Edging, Meaning Primitives & Edge Products",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Broad Signal Extraction",
+      "responsibility": "Identifying the surface topic or initial source signal."
+    },
+    {
+      "name": "Hidden Pressure Discovery",
+      "responsibility": "Finding the real cost, contradiction, friction or unspoken tension."
+    },
+    {
+      "name": "Surviving Edge Formation",
+      "responsibility": "Deriving the specific meaning that remains when generic statements are removed."
+    },
+    {
+      "name": "Governing Stance &amp; Consequence",
+      "responsibility": "Establishing the moral or emotional posture and consequences of inaction."
+    },
+    {
+      "name": "244 Meaning Primitives",
+      "responsibility": "Canonical meaning operators and their semantic roles."
+    },
+    {
+      "name": "Primitive Coalitions",
+      "responsibility": "Primary, support and suppression primitives, including conflict resolution."
+    },
+    {
+      "name": "Edge Product Compilation",
+      "responsibility": "Creating a versioned, evidence-linked semantic object."
+    },
+    {
+      "name": "Hypothesis Portfolio &amp; MCDA",
+      "responsibility": "Candidate diversity, ten eligibility gates and seven-dimensional integer-micros evaluation."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

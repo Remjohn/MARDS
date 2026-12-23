@@ -1,0 +1,51 @@
+{
+  "module_id": "M03",
+  "canonical_name": "Business Owner Identity DNA & Activative Brand Vault",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "BusinessOwnerIdentityDNA",
+      "responsibility": "The canonical representation of the business owner's identity."
+    },
+    {
+      "name": "Sacred Core",
+      "responsibility": "What the individual fundamentally protects, values and represents."
+    },
+    {
+      "name": "Contradictions &amp; Scars",
+      "responsibility": "Defining experiences, tensions, formative failures and lived realities."
+    },
+    {
+      "name": "Relational Signature",
+      "responsibility": "How the individual relates to customers, community, profession and environment."
+    },
+    {
+      "name": "Credible Activation Territory",
+      "responsibility": "What the individual can legitimately claim, challenge, defend and teach."
+    },
+    {
+      "name": "Activative Brand Profile",
+      "responsibility": "The evolution of identity into a recognizable and consistent public presence."
+    },
+    {
+      "name": "Voice, Editorial &amp; Visual Preferences",
+      "responsibility": "Approved expression, creative tendencies and personal taste."
+    },
+    {
+      "name": "Sealed Identity Vault",
+      "responsibility": "Versioning, inheritance, private/public boundaries and governed updates."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

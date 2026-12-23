@@ -1,0 +1,207 @@
+{
+  "coordination_policy": "flat_bounded_fan_out",
+  "max_parallel_workstreams": 4,
+  "workstreams": [
+    {
+      "id": "WS-A",
+      "name": "Source authority and traceability",
+      "lead_roles": [
+        "Mapper",
+        "Auditor",
+        "Ledger Steward"
+      ],
+      "parallel_group": "A",
+      "depends_on": [],
+      "owned_paths": [
+        "governance/source_authority/**",
+        "planning/source_to_module/**"
+      ],
+      "deliverables": [
+        "complete source authority inventory",
+        "source-to-module matrix",
+        "source gaps and contradictions register"
+      ],
+      "acceptance": [
+        "exact source path/version/authority recorded",
+        "standards and methodology content reviewed, not index-only",
+        "no unsupported assumptions promoted"
+      ]
+    },
+    {
+      "id": "WS-B",
+      "name": "22-module reconciliation and architecture",
+      "lead_roles": [
+        "Classifier",
+        "Planner",
+        "Auditor"
+      ],
+      "parallel_group": "A",
+      "depends_on": [
+        "WS-A"
+      ],
+      "owned_paths": [
+        "modules/**",
+        "planning/architecture/**",
+        "planning/dependency_graph/**"
+      ],
+      "deliverables": [
+        "original/intermediate/revised crosswalk",
+        "module responsibility and ownership",
+        "module dependency DAG"
+      ],
+      "acceptance": [
+        "22 modules retained or disposition justified",
+        "no duplicate shared capabilities",
+        "inputs/outputs/owner/consumers identified"
+      ]
+    },
+    {
+      "id": "WS-C",
+      "name": "Kernel and plugin host specification",
+      "lead_roles": [
+        "Planner",
+        "Executor",
+        "Verifier"
+      ],
+      "parallel_group": "A",
+      "depends_on": [
+        "WS-A"
+      ],
+      "owned_paths": [
+        "platform/kernel/**",
+        "contracts/plugin/**",
+        "schemas/plugin/**",
+        "docs/architecture/kernel/**"
+      ],
+      "deliverables": [
+        "kernel ADR and topology",
+        "plugin lifecycle and capability contract",
+        "host compatibility/integration assessment"
+      ],
+      "acceptance": [
+        "host duties separated from intelligence",
+        "no unsupported production-readiness claim",
+        "plugin contract has testable validation"
+      ]
+    },
+    {
+      "id": "WS-D",
+      "name": "Canonical identity and registry contracts",
+      "lead_roles": [
+        "Mapper",
+        "Classifier",
+        "Executor",
+        "Verifier"
+      ],
+      "parallel_group": "B",
+      "depends_on": [
+        "WS-A",
+        "WS-B"
+      ],
+      "owned_paths": [
+        "registries/**",
+        "contracts/identity/**",
+        "schemas/identity/**"
+      ],
+      "deliverables": [
+        "identity rules",
+        "registry manifest schema",
+        "legacy ID crosswalk plan"
+      ],
+      "acceptance": [
+        "stable identity and version lifecycle defined",
+        "provenance and ownership required",
+        "no unverified registry entries copied as authoritative"
+      ]
+    },
+    {
+      "id": "WS-E",
+      "name": "Representation, measurement and decision contracts",
+      "lead_roles": [
+        "Auditor",
+        "Classifier",
+        "Executor",
+        "Verifier"
+      ],
+      "parallel_group": "B",
+      "depends_on": [
+        "WS-A",
+        "WS-B"
+      ],
+      "owned_paths": [
+        "platform/representation/**",
+        "platform/measurement/**",
+        "platform/decision/**",
+        "contracts/decision/**",
+        "schemas/decision/**"
+      ],
+      "deliverables": [
+        "canonical multidimensional representation",
+        "measurement profiles",
+        "decision operation contracts"
+      ],
+      "acceptance": [
+        "non-numeric representations retained",
+        "feasibility separated from preference optimization",
+        "standalone PDO artifact-location question explicitly tracked; included Decision Science sources are available"
+      ]
+    },
+    {
+      "id": "WS-F",
+      "name": "Conscious Cuts vertical slice",
+      "lead_roles": [
+        "Planner",
+        "Executor",
+        "Verifier"
+      ],
+      "parallel_group": "C",
+      "depends_on": [
+        "WS-C",
+        "WS-D",
+        "WS-E"
+      ],
+      "owned_paths": [
+        "apps/conscious-cuts/**",
+        "workflows/conscious-cuts/**",
+        "plugins/applications/conscious-cuts/**"
+      ],
+      "deliverables": [
+        "one bounded real video-editing workflow",
+        "application plugin cards and implementations",
+        "end-to-end integration evidence"
+      ],
+      "acceptance": [
+        "real source media input",
+        "deterministic/typed transformation",
+        "verified output artifact and lineage receipt"
+      ]
+    },
+    {
+      "id": "WS-G",
+      "name": "POD and skills audit",
+      "lead_roles": [
+        "Mapper",
+        "Auditor",
+        "Planner",
+        "Verifier"
+      ],
+      "parallel_group": "A",
+      "depends_on": [],
+      "owned_paths": [
+        "governance/agent_pod/**",
+        "governance/skills/**"
+      ],
+      "deliverables": [
+        "skills inventory",
+        "authoring/auditing/review/build/verification skill dispositions",
+        "updated skill contracts"
+      ],
+      "acceptance": [
+        "skills remain capabilities not autonomous agents",
+        "old routing/OODA assumptions identified",
+        "reuse only validated procedures"
+      ]
+    }
+  ],
+  "note": "Parallelism is limited by dependencies and file ownership. These are work packages, not pre-created autonomous agents."
+}

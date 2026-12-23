@@ -1,0 +1,51 @@
+{
+  "module_id": "M02",
+  "canonical_name": "Source Truth, Evidence & Provenance Architecture",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Source Ontology",
+      "responsibility": "Interviews, field observations, audiovisual material, local records and other original sources."
+    },
+    {
+      "name": "Raw Source Preservation",
+      "responsibility": "Immutable source media, transcripts, timestamps and asset fingerprints."
+    },
+    {
+      "name": "Evidence Granularity",
+      "responsibility": "Exact quotes, source spans, local details and supporting observations."
+    },
+    {
+      "name": "Epistemic Classification",
+      "responsibility": "Known facts, inferences, interpretations and unresolved claims."
+    },
+    {
+      "name": "Claim Boundaries",
+      "responsibility": "`direct_fact`, `context_inference`, `metaphor_seed` and `forbidden_claim`."
+    },
+    {
+      "name": "Observation vs Interpretation",
+      "responsibility": "Separating what was observed from what intelligence systems infer."
+    },
+    {
+      "name": "Identity &amp; Privacy Boundaries",
+      "responsibility": "Public and private material, disclosure restrictions and source permissions."
+    },
+    {
+      "name": "Provenance &amp; Evidence Contracts",
+      "responsibility": "Immutable references, hashes, uncertainty and downstream evidence requirements."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

@@ -1,0 +1,51 @@
+{
+  "module_id": "M07",
+  "canonical_name": "SDA: Semantic Discernment & Invariant Preservation",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "SDA Constitutional Role",
+      "responsibility": "Its authority within the Activative Intelligence architecture."
+    },
+    {
+      "name": "Semantic Ontology",
+      "responsibility": "The canonical semantic entities and their relationships."
+    },
+    {
+      "name": "Archetypal &amp; Representational Geometry",
+      "responsibility": "The meaningful structures that must remain recognizable."
+    },
+    {
+      "name": "Semantic Invariants",
+      "responsibility": "What must survive interpretation, narrative adaptation and visual translation."
+    },
+    {
+      "name": "Allowed Transformations",
+      "responsibility": "Permitted abstraction, compression, juxtaposition and representation."
+    },
+    {
+      "name": "Semantic Boundaries &amp; Contradictions",
+      "responsibility": "What constitutes distortion, incompatibility or invalid interpretation."
+    },
+    {
+      "name": "SDA-to-SFL Crosswalk",
+      "responsibility": "How semantic intent can be translated into permissible delivery operations."
+    },
+    {
+      "name": "Semantic Validation Contracts",
+      "responsibility": "Evidence of fidelity, wrong-reading checks and downstream verification."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

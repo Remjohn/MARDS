@@ -1,0 +1,51 @@
+{
+  "module_id": "M08",
+  "canonical_name": "Mood State Architecture & Audience Routing",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Audience Affect State",
+      "responsibility": "Estimated audience starting condition."
+    },
+    {
+      "name": "Consumption Mode",
+      "responsibility": "PROCESSING, ESCAPE, DISCOVERY and STATUS."
+    },
+    {
+      "name": "Regulation Goal",
+      "responsibility": "COOLING, WARMING, CHANNELING and MAINTENANCE."
+    },
+    {
+      "name": "Scene Affect Target",
+      "responsibility": "The intended affective expression of an individual scene."
+    },
+    {
+      "name": "Audience Mood Routing",
+      "responsibility": "Permitted routes and semantic-affinity restrictions."
+    },
+    {
+      "name": "MoodTrajectoryPlan",
+      "responsibility": "The progression across the complete story."
+    },
+    {
+      "name": "SceneMoodDirective",
+      "responsibility": "Scene-specific emotional target and transition relationship."
+    },
+    {
+      "name": "Mood Evaluation &amp; Calibration",
+      "responsibility": "Confidence, transition suitability and real-world feedback."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

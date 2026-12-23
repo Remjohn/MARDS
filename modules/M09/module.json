@@ -1,0 +1,51 @@
+{
+  "module_id": "M09",
+  "canonical_name": "Activative Visual Semantics",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Recognition Intent",
+      "responsibility": "What human reality must be recognized?"
+    },
+    {
+      "name": "Recognition Carrier",
+      "responsibility": "Which real physical element carries that meaning?"
+    },
+    {
+      "name": "VisualSemanticPack",
+      "responsibility": "The structured semantic-to-visual handoff."
+    },
+    {
+      "name": "VisualAmplifierSeed",
+      "responsibility": "The initial visual activation specification."
+    },
+    {
+      "name": "Zero-Second Recognition",
+      "responsibility": "What must communicate before captions or audio are processed."
+    },
+    {
+      "name": "Sensory Anchor Objects",
+      "responsibility": "Tangible proof and meaningful physical details."
+    },
+    {
+      "name": "Wrong-Reading Locks",
+      "responsibility": "Preventing visual interpretations that contradict the intended meaning."
+    },
+    {
+      "name": "Semiotic Candidate Evaluation",
+      "responsibility": "Comparing valid recognition carriers using the 20-dimensional Semiotic MCDA architecture."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

@@ -1,0 +1,51 @@
+{
+  "module_id": "M06",
+  "canonical_name": "Activative Intelligence & Psychological Role-Tension Architecture",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Psychological Role-Tension Contract",
+      "responsibility": "The human role established within the unresolved tension."
+    },
+    {
+      "name": "Six Activation Directions",
+      "responsibility": "Mirror, target, tribe, moral, future-loss and aspiration."
+    },
+    {
+      "name": "Viewer Role Registry",
+      "responsibility": "Judge, witness, confessor, survivor, aspirer, believer, defender, insider, mourner and associated roles."
+    },
+    {
+      "name": "The Activation Economy",
+      "responsibility": "Stances, identity urges and the emotional value of participation."
+    },
+    {
+      "name": "Identity Urges &amp; Relief Returns",
+      "responsibility": "The canonical urge and reward taxonomies."
+    },
+    {
+      "name": "Activative Call Formula",
+      "responsibility": "How a premise becomes a public or private human invitation."
+    },
+    {
+      "name": "Human Reaction Layer",
+      "responsibility": "Expression capture, authentic reaction and transformation into source material."
+    },
+    {
+      "name": "Progressive Disclosure &amp; Activation Transfer",
+      "responsibility": "Comment-to-ReelCast, interview, follow-up, and preservation of activation intent through production."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

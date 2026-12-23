@@ -1,0 +1,229 @@
+{
+  "epics": [
+    {
+      "epic_id": "E00",
+      "title": "Repository bootstrap and engineering quality baseline",
+      "objective": "Create a reproducible repository with source protection, tests, schemas and CI.",
+      "owner": "Platform lead",
+      "status": "bootstrap_created",
+      "module_ids": [],
+      "dependencies": [],
+      "stories": [
+        "S0001",
+        "S0002"
+      ],
+      "acceptance_criteria": [
+        "Python tests pass from a clean checkout",
+        "project validator checks all 22 manifests and schema files",
+        "prototype source snapshot hash matches preservation manifest"
+      ]
+    },
+    {
+      "epic_id": "E01",
+      "title": "Source authority and 22-module crosswalk",
+      "objective": "Establish traceable source authority and reconcile original, intermediate and revised module structures.",
+      "owner": "Mapper + Auditor",
+      "status": "planned",
+      "module_ids": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ],
+      "dependencies": [
+        "E00"
+      ],
+      "stories": [
+        "S0101",
+        "S0102",
+        "S0103"
+      ],
+      "acceptance_criteria": [
+        "all relevant sources have paths, versions, authority and disposition",
+        "standalone PDO artifact-location question remains open; reconcile included 16 Decision Science chapters first",
+        "every revised module is mapped to original/intermediate source scope"
+      ]
+    },
+    {
+      "epic_id": "E02",
+      "title": "Kernel and plugin host contracts",
+      "objective": "Define and prove one minimal, deterministic plugin capability boundary.",
+      "owner": "Kernel workstream",
+      "status": "planned",
+      "module_ids": [
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ],
+      "dependencies": [
+        "E01"
+      ],
+      "stories": [
+        "S0201",
+        "S0202",
+        "S0203"
+      ],
+      "acceptance_criteria": [
+        "plugin manifest validates against schema",
+        "capability resolution is deterministic and ambiguity fails closed",
+        "existing host reuse decision backed by code and integration evidence"
+      ]
+    },
+    {
+      "epic_id": "E03",
+      "title": "Canonical identity and registry contracts",
+      "objective": "Define stable identities, ownership, versioning, provenance and registry lifecycle.",
+      "owner": "Registry workstream",
+      "status": "planned",
+      "module_ids": [
+        "M05",
+        "M07",
+        "M14",
+        "M15",
+        "M20"
+      ],
+      "dependencies": [
+        "E01"
+      ],
+      "stories": [
+        "S0301",
+        "S0302",
+        "S0303"
+      ],
+      "acceptance_criteria": [
+        "identity collisions and invalid lifecycle transitions rejected",
+        "legacy IDs preserved through explicit alias/supersession mapping",
+        "no unverified taxonomy/function entries promoted"
+      ]
+    },
+    {
+      "epic_id": "E04",
+      "title": "Evidence, source truth and refinement foundation",
+      "objective": "Implement source-preserving evidence/provenance and stage receipts for Module 02.",
+      "owner": "M02 owner",
+      "status": "planned",
+      "module_ids": [
+        "M02",
+        "M22"
+      ],
+      "dependencies": [
+        "E01",
+        "E03"
+      ],
+      "stories": [
+        "S0401",
+        "S0402",
+        "S0403"
+      ],
+      "acceptance_criteria": [
+        "raw source references are immutable and fingerprinted",
+        "observation/inference/interpretation distinctions are represented",
+        "refinement receipts validate and retain unresolved uncertainty"
+      ]
+    },
+    {
+      "epic_id": "E05",
+      "title": "Multidimensional representation and decision foundation",
+      "objective": "Implement typed representation and decision operations without collapsing their distinctions.",
+      "owner": "Decision workstream",
+      "status": "planned_blocked_on_PDO_resolution",
+      "module_ids": [
+        "M20",
+        "M02",
+        "M07"
+      ],
+      "dependencies": [
+        "E01",
+        "E03",
+        "E04"
+      ],
+      "stories": [
+        "S0501",
+        "S0502",
+        "S0503"
+      ],
+      "acceptance_criteria": [
+        "non-numeric and numeric representation forms preserved",
+        "feasibility and hard constraints precede preference optimization",
+        "decision records retain context, evidence and decision-time state"
+      ]
+    },
+    {
+      "epic_id": "E06",
+      "title": "Conscious Cuts first vertical workflow",
+      "objective": "Prove the shared intelligence stack through one real, measured video-editing workflow.",
+      "owner": "Conscious Cuts workstream",
+      "status": "planned",
+      "module_ids": [
+        "M02",
+        "M07",
+        "M15",
+        "M17",
+        "M18",
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ],
+      "dependencies": [
+        "E02",
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "stories": [
+        "S0601",
+        "S0602",
+        "S0603"
+      ],
+      "acceptance_criteria": [
+        "real media input enters the pipeline",
+        "typed decision produces a renderer-ready program",
+        "rendered output is independently verified and receipt-linked"
+      ]
+    },
+    {
+      "epic_id": "E07",
+      "title": "POD, skills and parallel delivery governance",
+      "objective": "Make bounded parallel planning and verified implementation repeatable.",
+      "owner": "Engineering coordinator",
+      "status": "planned",
+      "module_ids": [
+        "M22"
+      ],
+      "dependencies": [
+        "E00",
+        "E01"
+      ],
+      "stories": [
+        "S0701",
+        "S0702",
+        "S0703"
+      ],
+      "acceptance_criteria": [
+        "eight roles have explicit contracts and authority limits",
+        "workstream ownership prevents concurrent file collisions",
+        "authoring/auditing/review/build/verify skills are reconciled"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "module_id": "M12",
+  "canonical_name": "Visual Attention Operators & Feature Contracts",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Eight Visual Attention Operator Families",
+      "responsibility": "The canonical V_* operator taxonomy."
+    },
+    {
+      "name": "Twenty-Four Operator Subtypes",
+      "responsibility": "Their individual contracts and permitted operations."
+    },
+    {
+      "name": "Eleven Mandatory Feature Contracts",
+      "responsibility": "Required physical and compositional features."
+    },
+    {
+      "name": "Gaze Contracts",
+      "responsibility": "Direction, intention and relationship between subjects."
+    },
+    {
+      "name": "Hands Contracts",
+      "responsibility": "Physical evidence, craft and meaningful interaction."
+    },
+    {
+      "name": "Posture, Objects &amp; Distance",
+      "responsibility": "Embodied meaning and relational composition."
+    },
+    {
+      "name": "Authentic Source Constraints",
+      "responsibility": "Which features must exist in the actual footage and cannot be fabricated."
+    },
+    {
+      "name": "Feature Verification",
+      "responsibility": "Compliance, visual integrity and failure detection."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

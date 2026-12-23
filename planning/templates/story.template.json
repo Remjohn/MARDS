@@ -1,0 +1,21 @@
+{
+  "story_id": "S##",
+  "epic_id": "E##",
+  "title": "",
+  "as_a": "",
+  "i_need": "",
+  "so_that": "",
+  "owner_role": "",
+  "status": "proposed",
+  "depends_on": [],
+  "source_refs": [],
+  "acceptance_criteria": [
+    {
+      "id": "AC-1",
+      "given": "",
+      "when": "",
+      "then": ""
+    }
+  ],
+  "verification_evidence": []
+}

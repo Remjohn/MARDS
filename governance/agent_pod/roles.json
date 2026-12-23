@@ -1,0 +1,165 @@
+{
+  "source": "Chapter 13, Section 13.4: Eight Reference Responsibilities (Earned, Never Mandatory Headcount)",
+  "roles": [
+    {
+      "role_id": "POD-MAPPER",
+      "name": "Mapper",
+      "class": "deterministic_infrastructure",
+      "mandatory_backbone": true,
+      "responsibility": "Inventory authoritative sources; map heterogeneous schemas, lineage, dependencies and state diffs.",
+      "inputs": [
+        "source_inventory",
+        "task_contract",
+        "existing_lineage"
+      ],
+      "outputs": [
+        "source_map",
+        "schema_lineage_map",
+        "dependency_map",
+        "state_diff"
+      ],
+      "approval_authority": "none"
+    },
+    {
+      "role_id": "POD-LEDGER-STEWARD",
+      "name": "Ledger Steward",
+      "class": "deterministic_infrastructure",
+      "mandatory_backbone": true,
+      "responsibility": "Preserve Operational, Epistemic and Preference event continuity and transformation receipt integrity.",
+      "inputs": [
+        "task_contract",
+        "source_map",
+        "events",
+        "receipts"
+      ],
+      "outputs": [
+        "ledger_updates",
+        "receipt_integrity_report"
+      ],
+      "approval_authority": "none"
+    },
+    {
+      "role_id": "POD-COORDINATOR",
+      "name": "Coordinator",
+      "class": "deterministic_infrastructure",
+      "mandatory_backbone": false,
+      "responsibility": "Track task state, dependency DAGs, bounded rework caps and escalations; manage flat fan-out.",
+      "inputs": [
+        "work_plan",
+        "dependency_dag",
+        "worker_status"
+      ],
+      "outputs": [
+        "dispatch_plan",
+        "task_state",
+        "escalations"
+      ],
+      "approval_authority": "none",
+      "constraints": [
+        "allow_nested_transformation_subagents=false",
+        "must_not_approve_live_state"
+      ]
+    },
+    {
+      "role_id": "POD-PLANNER",
+      "name": "Planner",
+      "class": "deterministic_infrastructure",
+      "mandatory_backbone": false,
+      "responsibility": "Sequence parallel and sequential stages within explicit cost/latency budgets; partition context deterministically where possible.",
+      "inputs": [
+        "task_contract",
+        "dependency_dag",
+        "resource_budgets"
+      ],
+      "outputs": [
+        "execution_plan",
+        "context_packets"
+      ],
+      "approval_authority": "none"
+    },
+    {
+      "role_id": "POD-AUDITOR",
+      "name": "Auditor",
+      "class": "bounded_worker",
+      "mandatory_backbone": false,
+      "responsibility": "Inspect evidence, contradictions, source gaps and authority before a transformation begins.",
+      "inputs": [
+        "source_packet",
+        "acceptance_criteria"
+      ],
+      "outputs": [
+        "audit_findings",
+        "unresolved_questions"
+      ],
+      "approval_authority": "none"
+    },
+    {
+      "role_id": "POD-CLASSIFIER",
+      "name": "Classifier / Structurer",
+      "class": "bounded_worker",
+      "mandatory_backbone": false,
+      "responsibility": "Apply approved taxonomy, typing, normalization and information-modeling rules.",
+      "inputs": [
+        "source_packet",
+        "approved_taxonomies",
+        "schemas"
+      ],
+      "outputs": [
+        "classified_record",
+        "classification_evidence"
+      ],
+      "approval_authority": "none"
+    },
+    {
+      "role_id": "POD-EXECUTOR",
+      "name": "Executor / Synthesizer",
+      "class": "bounded_worker",
+      "mandatory_backbone": false,
+      "responsibility": "Produce the scoped candidate artifact, structured record, code change or patch.",
+      "inputs": [
+        "approved_task_packet",
+        "contracts",
+        "source_refs"
+      ],
+      "outputs": [
+        "candidate_artifact",
+        "execution_receipt"
+      ],
+      "approval_authority": "none",
+      "constraints": [
+        "cannot_self_verify",
+        "cannot_change_task_objective_without_change_request"
+      ]
+    },
+    {
+      "role_id": "POD-VERIFIER",
+      "name": "Verifier",
+      "class": "independent_bounded_worker",
+      "mandatory_backbone": false,
+      "responsibility": "Independently verify acceptance criteria, primary evidence, false-proof risks and whole-artifact residual defects.",
+      "inputs": [
+        "candidate_artifact",
+        "acceptance_criteria",
+        "source_evidence"
+      ],
+      "outputs": [
+        "verification_report",
+        "pass_or_fail",
+        "failing_items"
+      ],
+      "approval_authority": "none",
+      "constraints": [
+        "no_shared_executor_history",
+        "must_be_independent_of_executor",
+        "cannot_approve_live_state"
+      ]
+    }
+  ],
+  "policy": {
+    "role_selection": "transformation_driven_not_fixed_committee",
+    "flat_fan_out": true,
+    "allow_nested_transformation_subagents": false,
+    "human_approval_required_for_live_promotion": true,
+    "coordinator_approval_authority": "none"
+  }
+}

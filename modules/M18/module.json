@@ -1,0 +1,51 @@
+{
+  "module_id": "M18",
+  "canonical_name": "Activative Compiler & Five-Layer Visual Compilation",
+  "layer": {
+    "id": "02",
+    "name": "Compilation"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Input Compilation",
+      "responsibility": "Resolve source evidence, BusinessOwnerIdentityDNA, ContextPremise and EdgeProduct."
+    },
+    {
+      "name": "ActivativeIntelligencePack Compilation",
+      "responsibility": "Establish the activation program, identity tension, viewer role, stance and participation path."
+    },
+    {
+      "name": "VisualSemanticPack Compilation",
+      "responsibility": "Resolve RecognitionIntent, RecognitionCarrier and VisualAmplifierSeed."
+    },
+    {
+      "name": "VisualNarrativeProgram Compilation",
+      "responsibility": "Resolve beats, visual progression, pattern matching and interruptions."
+    },
+    {
+      "name": "Somatic &amp; Sensory Compilation",
+      "responsibility": "Integrate MoodTrajectoryPlan, SceneMoodDirective and T/V routes."
+    },
+    {
+      "name": "CompositionIntent Compilation",
+      "responsibility": "Resolve V_* operators, feature contracts and spatial requirements."
+    },
+    {
+      "name": "Format-Specific Realization Planning",
+      "responsibility": "Produce the appropriate handoff for ConsciousCuts or Open Carrusel."
+    },
+    {
+      "name": "Activation Transfer Fidelity",
+      "responsibility": "Track whether the original meaning and purpose survive the five production checkpoints."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

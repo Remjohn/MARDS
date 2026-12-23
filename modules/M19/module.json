@@ -1,0 +1,51 @@
+{
+  "module_id": "M19",
+  "canonical_name": "JIT Skill Compiler & Scene Execution Capsule Runtime",
+  "layer": {
+    "id": "03",
+    "name": "Runtime"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Registry Resolution",
+      "responsibility": "Retrieve the authoritative principles, creative blueprints, hard negatives and entity preferences."
+    },
+    {
+      "name": "Class 8 Sealed Vault Resolution",
+      "responsibility": "Retrieve the applicable business owner and brand-specific preferences."
+    },
+    {
+      "name": "Context Partitioning &amp; ContextLedger",
+      "responsibility": "Assemble the minimum task-specific context without transferring conversational history unnecessarily."
+    },
+    {
+      "name": "Recipe Instantiation",
+      "responsibility": "Resolve a reusable recipe into a specific scene instance."
+    },
+    {
+      "name": "Micro-Capsule Construction",
+      "responsibility": "Compile the actual scene-specific execution environment."
+    },
+    {
+      "name": "Typed Runtime Contract",
+      "responsibility": "Define inputs, allowed ingredients, outputs and receptor compatibility."
+    },
+    {
+      "name": "Decision Space Definition",
+      "responsibility": "Distinguish hard constraints, soft preferences and adaptive decisions."
+    },
+    {
+      "name": "Version Pinning &amp; Provenance",
+      "responsibility": "Record registry versions, blueprint references, hashes and compilation receipts."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

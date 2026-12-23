@@ -1,0 +1,51 @@
+{
+  "module_id": "M16",
+  "canonical_name": "Blueprint & Intelligence Vault / Scene Builder Architecture",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Content &amp; Format Blueprint Registry",
+      "responsibility": "Reusable creative production blueprints."
+    },
+    {
+      "name": "Narrative Container Registry",
+      "responsibility": "HOOK, SETUP, CHALLENGE, TURNING_POINT, RESOLUTION and VISION."
+    },
+    {
+      "name": "Editorial Component Registry",
+      "responsibility": "The reusable semantic and narrative components."
+    },
+    {
+      "name": "Scene Template Registry",
+      "responsibility": "Concrete visual and audio compositions."
+    },
+    {
+      "name": "Effect &amp; Microfunction Dependencies",
+      "responsibility": "Atomic treatments and implementation relationships."
+    },
+    {
+      "name": "Scoring Models &amp; Selection Policies",
+      "responsibility": "How candidate constructions are evaluated."
+    },
+    {
+      "name": "Scene Recipe Library",
+      "responsibility": "Reusable combinations of compatible creative ingredients."
+    },
+    {
+      "name": "Executable Example Vault",
+      "responsibility": "Positive, negative, boundary, contrastive and recovery examples, with versioned acceptance reasons."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

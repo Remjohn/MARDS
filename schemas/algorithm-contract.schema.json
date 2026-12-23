@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mards.local/schemas/algorithm-contract.schema.json",
+  "title": "MARDS Algorithm Contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "algorithm_id",
+    "name",
+    "version",
+    "owner",
+    "purpose",
+    "inputs",
+    "outputs",
+    "preconditions",
+    "postconditions",
+    "determinism",
+    "failure_modes",
+    "verification",
+    "source_refs"
+  ],
+  "properties": {
+    "algorithm_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "owner": {
+      "type": "string"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "contract_ref"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "contract_ref": {
+            "type": "string"
+          },
+          "required": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "contract_ref"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "contract_ref": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "preconditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "postconditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "determinism": {
+      "enum": [
+        "deterministic",
+        "stochastic",
+        "model_assisted",
+        "human_authorized"
+      ]
+    },
+    "failure_modes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "abstention_behavior": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "measurements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "resource_budget_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verification": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  }
+}

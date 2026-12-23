@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mards.local/schemas/plugin-manifest.schema.json",
+  "title": "MARDS Plugin Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "plugin_id",
+    "name",
+    "version",
+    "contract_version",
+    "kind",
+    "owner",
+    "determinism",
+    "status",
+    "provides",
+    "requires"
+  ],
+  "properties": {
+    "plugin_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:[._:-][a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+(?:[-+][0-9A-Za-z.-]+)?$"
+    },
+    "contract_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "kind": {
+      "enum": [
+        "algorithm",
+        "workflow",
+        "application",
+        "adapter",
+        "infrastructure"
+      ]
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "determinism": {
+      "enum": [
+        "deterministic",
+        "stochastic",
+        "model_assisted",
+        "human_authorized"
+      ]
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "experimental",
+        "approved",
+        "deprecated",
+        "retired"
+      ]
+    },
+    "provides": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/capabilityRef"
+      },
+      "uniqueItems": true
+    },
+    "requires": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/capabilityRef"
+      },
+      "uniqueItems": true
+    },
+    "resource_profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "max_runtime_ms": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_memory_mb": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "network_access": {
+          "type": "boolean"
+        }
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "verification_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "capabilityRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "capability_id",
+        "version_range"
+      ],
+      "properties": {
+        "capability_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[._:-][a-z0-9]+)*$"
+        },
+        "version_range": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

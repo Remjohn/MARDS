@@ -1,0 +1,69 @@
+{
+  "status": "initial_registry_map_not_populated",
+  "registries": [
+    {
+      "registry_id": "REG-IDENTITIES",
+      "name": "Canonical Identity Index",
+      "owner": "Shared platform",
+      "consumer": "all modules/plugins/workflows",
+      "population_status": "contract_only"
+    },
+    {
+      "registry_id": "REG-PRIMITIVES",
+      "name": "Meaning Primitives",
+      "owner": "M05",
+      "consumer": "M05/M06/M07 and downstream compilers",
+      "population_status": "source_extraction_and_identity_crosswalk_pending"
+    },
+    {
+      "registry_id": "REG-SDA",
+      "name": "SDA Semantic Ontology and Invariants",
+      "owner": "M07",
+      "consumer": "M07/M18/M19/M20/M21/M22",
+      "population_status": "authoritative_doctrine_reconciliation_pending"
+    },
+    {
+      "registry_id": "REG-SFL",
+      "name": "SFL Function / Sensory Production Operator Registry",
+      "owner": "M15",
+      "consumer": "M15/M18/M19/M21",
+      "population_status": "function_inventory_and_contract_reconciliation_pending"
+    },
+    {
+      "registry_id": "REG-CS",
+      "name": "Creative Subsystem Policy Registry",
+      "owner": "M14",
+      "consumer": "M14/M18/M19/M20/M21",
+      "population_status": "source_inventory_and_contract_reconciliation_pending"
+    },
+    {
+      "registry_id": "REG-TAXONOMIES",
+      "name": "Domain Taxonomy Index",
+      "owner": "module-owned",
+      "consumer": "classification capabilities",
+      "population_status": "module_owned_taxonomies_pending"
+    },
+    {
+      "registry_id": "REG-ONTOLOGIES",
+      "name": "Domain Ontology Index",
+      "owner": "module-owned",
+      "consumer": "representation and decision capabilities",
+      "population_status": "module_owned_ontologies_pending"
+    },
+    {
+      "registry_id": "REG-MEASUREMENTS",
+      "name": "Measurement Profile Registry",
+      "owner": "M20/shared measurement",
+      "consumer": "M20 and algorithm plugins",
+      "population_status": "method_scale_unit_provenance_reconciliation_pending"
+    },
+    {
+      "registry_id": "REG-ALGORITHMS",
+      "name": "Algorithm Capability Registry",
+      "owner": "shared platform + module owners",
+      "consumer": "kernel/workflows",
+      "population_status": "contract_only"
+    }
+  ],
+  "rule": "Do not populate registry entries until canonical identity, authoritative source, owner, consumers, version and validation are established."
+}

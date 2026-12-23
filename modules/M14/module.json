@@ -1,0 +1,51 @@
+{
+  "module_id": "M14",
+  "canonical_name": "Creative Subsystem Policy Registry",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Canonical CS-001-CS-034 Registry",
+      "responsibility": "Identity, version and authoritative definitions."
+    },
+    {
+      "name": "Eight Capability Families",
+      "responsibility": "The functional organization of the existing subsystems."
+    },
+    {
+      "name": "Scope Classification",
+      "responsibility": "Content, sequence, scene, shot, transition and frame."
+    },
+    {
+      "name": "Subsystem Kind",
+      "responsibility": "Measure, classify, score, select, plan, validate, monitor or transform."
+    },
+    {
+      "name": "Typed Signal Contracts",
+      "responsibility": "Inputs, outputs, units and confidence."
+    },
+    {
+      "name": "Activation Conditions &amp; Dependencies",
+      "responsibility": "When a subsystem is relevant and what it requires."
+    },
+    {
+      "name": "Enforcement Policies",
+      "responsibility": "Block, warn, revise, abstain or observe."
+    },
+    {
+      "name": "Calibration &amp; Capsule Binding",
+      "responsibility": "Implementation maturity, evaluation and runtime activation."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

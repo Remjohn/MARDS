@@ -1,0 +1,477 @@
+{
+  "stories": [
+    {
+      "story_id": "S0001",
+      "epic_id": "E00",
+      "title": "Run bootstrap tests and project validation",
+      "owner_role": "Platform engineer",
+      "as_a": "Set up the repository locally",
+      "so_that": "the baseline is reproducible",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0001-AC1",
+          "given": "approved source and task contract",
+          "when": "run bootstrap tests and project validation",
+          "then": "python -m unittest discover -s tests -v"
+        },
+        {
+          "id": "S0001-AC2",
+          "given": "approved source and task contract",
+          "when": "run bootstrap tests and project validation",
+          "then": "python scripts/validate_project.py"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0002",
+      "epic_id": "E00",
+      "title": "Verify preserved Conscious Cuts prototype snapshot",
+      "owner_role": "Mapper",
+      "as_a": "trace original HTML prototype",
+      "so_that": "its source hash and source path are known",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0002-AC1",
+          "given": "approved source and task contract",
+          "when": "verify preserved conscious cuts prototype snapshot",
+          "then": "SHA-256 equals preservation manifest"
+        },
+        {
+          "id": "S0002-AC2",
+          "given": "approved source and task contract",
+          "when": "verify preserved conscious cuts prototype snapshot",
+          "then": "source file opens as a standalone HTML document"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0101",
+      "epic_id": "E01",
+      "title": "Complete source authority inventory",
+      "owner_role": "Mapper",
+      "as_a": "inventory source files and authority",
+      "so_that": "planning tasks have exact source anchors",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0101-AC1",
+          "given": "approved source and task contract",
+          "when": "complete source authority inventory",
+          "then": "standards and methodologies files individually indexed"
+        },
+        {
+          "id": "S0101-AC2",
+          "given": "approved source and task contract",
+          "when": "complete source authority inventory",
+          "then": "missing source gaps recorded"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0102",
+      "epic_id": "E01",
+      "title": "Reconcile all 22 module versions",
+      "owner_role": "Classifier",
+      "as_a": "crosswalk original/intermediate/revised catalogues",
+      "so_that": "module identities and scope are stable",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0102-AC1",
+          "given": "approved source and task contract",
+          "when": "reconcile all 22 module versions",
+          "then": "22 rows with old/new IDs, status and rationale"
+        },
+        {
+          "id": "S0102-AC2",
+          "given": "approved source and task contract",
+          "when": "reconcile all 22 module versions",
+          "then": "no responsibility silently dropped"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0103",
+      "epic_id": "E01",
+      "title": "Build module-to-source-to-solution traceability matrix",
+      "owner_role": "Mapper",
+      "as_a": "map each module to its source materials and existing implementations",
+      "so_that": "reuse decisions can be tested",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0103-AC1",
+          "given": "approved source and task contract",
+          "when": "build module-to-source-to-solution traceability matrix",
+          "then": "every mapping includes exact path and authority status"
+        },
+        {
+          "id": "S0103-AC2",
+          "given": "approved source and task contract",
+          "when": "build module-to-source-to-solution traceability matrix",
+          "then": "unverified assets remain candidates"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0201",
+      "epic_id": "E02",
+      "title": "Finalize plugin manifest and capability contracts",
+      "owner_role": "Kernel engineer",
+      "as_a": "specify plugin identity, requirements and capabilities",
+      "so_that": "plugins can be validated consistently",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0201-AC1",
+          "given": "approved source and task contract",
+          "when": "finalize plugin manifest and capability contracts",
+          "then": "schema and Python parser agree on test cases"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0202",
+      "epic_id": "E02",
+      "title": "Assess existing KernelPluginHost and alternative runtime spine",
+      "owner_role": "Kernel engineer",
+      "as_a": "inspect construction, lifecycle, capability exchange and production use",
+      "so_that": "reuse is evidence-based",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0202-AC1",
+          "given": "approved source and task contract",
+          "when": "assess existing kernelpluginhost and alternative runtime spine",
+          "then": "real integration test proves plugin load/execute/dispose path or ADR rejects it"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0203",
+      "epic_id": "E02",
+      "title": "Define minimal host lifecycle and failure contracts",
+      "owner_role": "Kernel engineer",
+      "as_a": "specify mount, validate, resolve, execute, receipt, quarantine and teardown",
+      "so_that": "host failures are explicit",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0203-AC1",
+          "given": "approved source and task contract",
+          "when": "define minimal host lifecycle and failure contracts",
+          "then": "failure/rollback/teardown cases have contract tests"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0301",
+      "epic_id": "E03",
+      "title": "Define canonical identity policy",
+      "owner_role": "Registry engineer",
+      "as_a": "define stable IDs, aliases, ownership and supersession",
+      "so_that": "identities do not drift",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0301-AC1",
+          "given": "approved source and task contract",
+          "when": "define canonical identity policy",
+          "then": "collision and migration tests pass"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0302",
+      "epic_id": "E03",
+      "title": "Build legacy registry crosswalk",
+      "owner_role": "Mapper",
+      "as_a": "extract existing primitive/function/CS/SFL/ontology identities",
+      "so_that": "duplicates and overlaps are visible",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0302-AC1",
+          "given": "approved source and task contract",
+          "when": "build legacy registry crosswalk",
+          "then": "all retained IDs have source evidence"
+        },
+        {
+          "id": "S0302-AC2",
+          "given": "approved source and task contract",
+          "when": "build legacy registry crosswalk",
+          "then": "conflicts marked unresolved"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0303",
+      "epic_id": "E03",
+      "title": "Implement versioned registry manifest and validator",
+      "owner_role": "Platform engineer",
+      "as_a": "validate registry item lifecycle and references",
+      "so_that": "registries have enforceable quality gates",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0303-AC1",
+          "given": "approved source and task contract",
+          "when": "implement versioned registry manifest and validator",
+          "then": "schema and validator reject invalid owner/version/provenance"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0401",
+      "epic_id": "E04",
+      "title": "Implement Module 02 evidence/source reference contracts",
+      "owner_role": "M02 engineer",
+      "as_a": "preserve raw sources and claim lineage",
+      "so_that": "evidence is traceable",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0401-AC1",
+          "given": "approved source and task contract",
+          "when": "implement module 02 evidence/source reference contracts",
+          "then": "source fingerprint and immutable source ref verified"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0402",
+      "epic_id": "E04",
+      "title": "Implement epistemic classification record",
+      "owner_role": "M02 engineer",
+      "as_a": "distinguish observation, fact, inference, interpretation and unknown",
+      "so_that": "the system does not overstate claims",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0402-AC1",
+          "given": "approved source and task contract",
+          "when": "implement epistemic classification record",
+          "then": "source span and uncertainty retained"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0403",
+      "epic_id": "E04",
+      "title": "Implement six-stage refinement receipt",
+      "owner_role": "M02/M22 engineer",
+      "as_a": "record inputs, outputs, state changes and verification at stage transitions",
+      "so_that": "transformations are auditable",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0403-AC1",
+          "given": "approved source and task contract",
+          "when": "implement six-stage refinement receipt",
+          "then": "receipt schema and transition tests pass"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0501",
+      "epic_id": "E05",
+      "title": "Implement multidimensional representation envelope",
+      "owner_role": "Decision engineer",
+      "as_a": "represent categorical, ordinal, numeric, semantic, relational and temporal forms",
+      "so_that": "information remains faithful",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0501-AC1",
+          "given": "approved source and task contract",
+          "when": "implement multidimensional representation envelope",
+          "then": "round-trip tests preserve values, units and qualifiers"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0502",
+      "epic_id": "E05",
+      "title": "Reconcile PDO and Decision Science contracts",
+      "owner_role": "Decision architect",
+      "as_a": "map 16 chapters to canonical decision entities and operations",
+      "so_that": "decision implementation is normatively grounded",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0502-AC1",
+          "given": "approved source and task contract",
+          "when": "reconcile pdo and decision science contracts",
+          "then": "PDO source location resolved; contract ownership/consumer matrix approved"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0503",
+      "epic_id": "E05",
+      "title": "Implement feasibility-first decision pipeline",
+      "owner_role": "Decision engineer",
+      "as_a": "separate hard eligibility, evaluation, preference optimization and selection",
+      "so_that": "decisions are explainable and valid",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0503-AC1",
+          "given": "approved source and task contract",
+          "when": "implement feasibility-first decision pipeline",
+          "then": "infeasible alternatives never win by compensatory scoring"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0601",
+      "epic_id": "E06",
+      "title": "Select and specify one Conscious Cuts workflow slice",
+      "owner_role": "Product + Planner",
+      "as_a": "choose a single real workflow with measurable output",
+      "so_that": "first integration target is bounded",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0601-AC1",
+          "given": "approved source and task contract",
+          "when": "select and specify one conscious cuts workflow slice",
+          "then": "workflow has exact input/output and acceptance contract"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0602",
+      "epic_id": "E06",
+      "title": "Connect decision result to executable video edit program",
+      "owner_role": "Application engineer",
+      "as_a": "compile selected solution into renderer-ready instructions",
+      "so_that": "intelligence affects actual output",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0602-AC1",
+          "given": "approved source and task contract",
+          "when": "connect decision result to executable video edit program",
+          "then": "same source and policy inputs produce reproducible planned output"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0603",
+      "epic_id": "E06",
+      "title": "Run end-to-end render and independent verification",
+      "owner_role": "Verifier",
+      "as_a": "verify output against source, editorial and technical constraints",
+      "so_that": "the vertical slice is genuinely operational",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0603-AC1",
+          "given": "approved source and task contract",
+          "when": "run end-to-end render and independent verification",
+          "then": "artifact, metrics, receipt and verifier report are persisted"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0701",
+      "epic_id": "E07",
+      "title": "Implement POD task and agent contracts",
+      "owner_role": "POD engineer",
+      "as_a": "enforce role scope, authority and flat coordination",
+      "so_that": "parallel work is bounded",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0701-AC1",
+          "given": "approved source and task contract",
+          "when": "implement pod task and agent contracts",
+          "then": "nested transformation agents rejected; coordinator cannot approve"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0702",
+      "epic_id": "E07",
+      "title": "Audit existing authoring, review, build and verification skills",
+      "owner_role": "Skills auditor",
+      "as_a": "classify retain/update/rewrite/merge/retire",
+      "so_that": "skills match deterministic-first engineering",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0702-AC1",
+          "given": "approved source and task contract",
+          "when": "audit existing authoring, review, build and verification skills",
+          "then": "every migrated skill has inputs, outputs, tools and tests"
+        }
+      ],
+      "source_refs": []
+    },
+    {
+      "story_id": "S0703",
+      "epic_id": "E07",
+      "title": "Establish parallel workstream scheduler and integration gate",
+      "owner_role": "Coordinator",
+      "as_a": "assign independent ownership and dependency-aware fan-out",
+      "so_that": "workers do not collide or self-approve",
+      "status": "proposed",
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "S0703-AC1",
+          "given": "approved source and task contract",
+          "when": "establish parallel workstream scheduler and integration gate",
+          "then": "branch ownership and merge verification demonstrated"
+        }
+      ],
+      "source_refs": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "archive_filename": "codebase_full_jit_docs.zip",
+  "archive_sha256": "f899195039d02b897e45409f54c35c65a58dba4ca07974d6dc07743b5e42a026",
+  "archive_entry_count": 7958,
+  "generated_date": "2026-12-23",
+  "pdo_standalone_spec_found": false,
+  "snapshots_included": {
+    "decision_science_chapters": 16,
+    "foundations_chapters": 13,
+    "chapter_13": true,
+    "revised_22_module_proposal": true,
+    "skill_authoring_guide_v4": true,
+    "editing_pod_v0_7_2": true,
+    "conscious_cuts_prototype": "docs/Prototypes/ConsciousCuts-Video-Editor-v7.html"
+  },
+  "unresolved": [
+    "Reconcile every version of the 22-module proposal",
+    "Review all indexed standards and modernized methodologies",
+    "Complete old implementation/schema/plugin-card inventory and compatibility tests",
+    "Confirm whether a distinct authoritative standalone PDO draft exists beyond the included 16 Decision Science chapters and locate it if so",
+    "Locate/re-import and directly inspect the separately referenced Module 20 v0.1.0 candidate package",
+    "Reconcile every version of the 22-module proposal",
+    "Review all indexed standards and modernized methodologies",
+    "Complete old implementation/schema/plugin-card inventory and compatibility tests"
+  ],
+  "indexed_file_counts": {
+    "docs/standards": 837,
+    "docs/methodology/modernized_methodologies": 41
+  },
+  "decision_science_source_material_included": true,
+  "decision_ontology_and_preference_sources": [
+    "CHAPTER_03_DECISION_ONTOLOGY_CANONICAL_VOCABULARY.md",
+    "CHAPTER_09_PREFERENCE_SUBJECTS_OWNERSHIP_SCOPE.md",
+    "CHAPTER_10_PREFERENCE_ASSESSMENT_ELICITATION_DISCOVERY.md",
+    "CHAPTER_11_PREFERENCE_PROFILES_VALUE_FUNCTIONS.md"
+  ],
+  "module20_definition_in_22_module_proposal": true,
+  "module20_candidate_package_status": "not_embedded_in_full_archive; prior conversation context referenced a separate candidate package but artifact not currently verifiable in build workspace"
+}

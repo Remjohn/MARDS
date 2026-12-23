@@ -1,0 +1,51 @@
+{
+  "module_id": "M04",
+  "canonical_name": "Context Premise, Local Town DNA & Amplification Research",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Audience Reality",
+      "responsibility": "The actual conditions, experiences and pressures of the intended audience."
+    },
+    {
+      "name": "Local Town DNA",
+      "responsibility": "Local geography, history, culture, commerce and community relationships."
+    },
+    {
+      "name": "Context Premise",
+      "responsibility": "Hidden beliefs, coping patterns, emotional triggers and social pressures."
+    },
+    {
+      "name": "Audience &amp; Tribe Segmentation",
+      "responsibility": "Different audience identities, shared experiences and relationship structures."
+    },
+    {
+      "name": "Amplification Research",
+      "responsibility": "Discovering which information amplifies authentic authority and relevance."
+    },
+    {
+      "name": "Evidence-Grounded Context",
+      "responsibility": "Verified local facts and explicit inference boundaries."
+    },
+    {
+      "name": "Amplification Hypotheses",
+      "responsibility": "Candidate angles, tensions and opportunities for meaningful engagement."
+    },
+    {
+      "name": "Context Intelligence Contracts",
+      "responsibility": "`ContextPremise`, `AmplificationResearch` and their downstream interfaces."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

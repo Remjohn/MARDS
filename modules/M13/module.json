@@ -1,0 +1,51 @@
+{
+  "module_id": "M13",
+  "canonical_name": "Visual Syntax Builder & Composition Intent",
+  "layer": {
+    "id": "01",
+    "name": "Authoring"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Composition Ontology",
+      "responsibility": "The distinction between meaning, attention and layout."
+    },
+    {
+      "name": "Bounding Box Architecture",
+      "responsibility": "Positions, dimensions and normalized spatial relationships."
+    },
+    {
+      "name": "Visual Hierarchy",
+      "responsibility": "The intended eye path and attention order."
+    },
+    {
+      "name": "Negative Space &amp; Protected Areas",
+      "responsibility": "Face, object, evidence and typography reservations."
+    },
+    {
+      "name": "Spatial Transformations",
+      "responsibility": "Crop, scale, light, occlusion and relative positioning."
+    },
+    {
+      "name": "Typography &amp; Graphic Placement",
+      "responsibility": "Text hierarchy, readability and editorial restraint."
+    },
+    {
+      "name": "CompositionIntent &amp; CompositionAssetPack",
+      "responsibility": "The structured composition handoff."
+    },
+    {
+      "name": "Deterministic Layout Validation",
+      "responsibility": "Collision detection, protected zones and format-specific constraints."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

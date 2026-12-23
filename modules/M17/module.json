@@ -1,0 +1,51 @@
+{
+  "module_id": "M17",
+  "canonical_name": "Format Harness, Story Arc, Storybeat & Archetype Architecture",
+  "layer": {
+    "id": "02",
+    "name": "Compilation"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Content Format Ontology",
+      "responsibility": "What production formats exist and what their individual requirements are."
+    },
+    {
+      "name": "Format Harness Registry",
+      "responsibility": "ReelCast Flyer, Single Image, Triptych, Carousel, Shortform Reel, Longform Storyboard, Thumbnail and B-Roll Pack."
+    },
+    {
+      "name": "Story Arc Grammar",
+      "responsibility": "Narrative structure, stages, constraints and transitions."
+    },
+    {
+      "name": "Storybeat Discovery &amp; Evaluation",
+      "responsibility": "Identifying and evaluating meaningful narrative moments."
+    },
+    {
+      "name": "Historical Content Archetype Registry",
+      "responsibility": "The 96 archetypes and their eight families."
+    },
+    {
+      "name": "Format-to-Arc Compatibility",
+      "responsibility": "Which arcs, scenes and archetypes are compatible with each format."
+    },
+    {
+      "name": "Sequence-Level Timing",
+      "responsibility": "Pacing, music BPM, rhythm, emotional progression and narrative duration."
+    },
+    {
+      "name": "Multi-Surface Adaptation",
+      "responsibility": "How a common activation purpose can produce different formats without losing its meaning."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}

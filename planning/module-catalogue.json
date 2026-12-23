@@ -1,0 +1,186 @@
+{
+  "catalogue_source": "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md",
+  "catalogue_status": "revised_six_layer_working_catalogue_not_ratified",
+  "module_count": 22,
+  "modules": [
+    {
+      "module_id": "M01",
+      "canonical_name": "Activative Constitution, Governing Principles & Taste",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M02",
+      "canonical_name": "Source Truth, Evidence & Provenance Architecture",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M03",
+      "canonical_name": "Business Owner Identity DNA & Activative Brand Vault",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M04",
+      "canonical_name": "Context Premise, Local Town DNA & Amplification Research",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M05",
+      "canonical_name": "Matrix of Edging, Meaning Primitives & Edge Products",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M06",
+      "canonical_name": "Activative Intelligence & Psychological Role-Tension Architecture",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M07",
+      "canonical_name": "SDA: Semantic Discernment & Invariant Preservation",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M08",
+      "canonical_name": "Mood State Architecture & Audience Routing",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M09",
+      "canonical_name": "Activative Visual Semantics",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M10",
+      "canonical_name": "Activative Visual Narrative Engine",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M11",
+      "canonical_name": "T/V Somatic Routing & Sensory Experience Architecture",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M12",
+      "canonical_name": "Visual Attention Operators & Feature Contracts",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M13",
+      "canonical_name": "Visual Syntax Builder & Composition Intent",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M14",
+      "canonical_name": "Creative Subsystem Policy Registry",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M15",
+      "canonical_name": "SFL: Subliminal Function & Sensory Production Operator Registry",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M16",
+      "canonical_name": "Blueprint & Intelligence Vault / Scene Builder Architecture",
+      "layer": {
+        "id": "01",
+        "name": "Authoring"
+      }
+    },
+    {
+      "module_id": "M17",
+      "canonical_name": "Format Harness, Story Arc, Storybeat & Archetype Architecture",
+      "layer": {
+        "id": "02",
+        "name": "Compilation"
+      }
+    },
+    {
+      "module_id": "M18",
+      "canonical_name": "Activative Compiler & Five-Layer Visual Compilation",
+      "layer": {
+        "id": "02",
+        "name": "Compilation"
+      }
+    },
+    {
+      "module_id": "M19",
+      "canonical_name": "JIT Skill Compiler & Scene Execution Capsule Runtime",
+      "layer": {
+        "id": "03",
+        "name": "Runtime"
+      }
+    },
+    {
+      "module_id": "M20",
+      "canonical_name": "Decision Engineering, Measurement & Dependency-Aware Solving",
+      "layer": {
+        "id": "04",
+        "name": "Intelligence"
+      }
+    },
+    {
+      "module_id": "M21",
+      "canonical_name": "Scene Graph, VideoEditProgram & Rendering Architecture",
+      "layer": {
+        "id": "05",
+        "name": "Execution"
+      }
+    },
+    {
+      "module_id": "M22",
+      "canonical_name": "Data Refinement POD, Verification & Governed Learning",
+      "layer": {
+        "id": "06",
+        "name": "Verification"
+      }
+    }
+  ],
+  "dependency_status": "pending_original_intermediate_reconciliation",
+  "pdo_status": "decision_science_16_chapters_included; exact_standalone_draft_filename_not_found",
+  "module20_status": "module_20_definition_in_22_module_proposal; separate_v0_1_0_candidate_not_embedded_in_archive_and_not_currently_verifiable"
+}

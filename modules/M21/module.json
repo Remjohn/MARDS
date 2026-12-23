@@ -1,0 +1,51 @@
+{
+  "module_id": "M21",
+  "canonical_name": "Scene Graph, VideoEditProgram & Rendering Architecture",
+  "layer": {
+    "id": "05",
+    "name": "Execution"
+  },
+  "status": "planned_source_reconciliation_required",
+  "responsibilities": [
+    {
+      "name": "Scene Execution Graph",
+      "responsibility": "Translate compiled scene decisions into typed execution nodes."
+    },
+    {
+      "name": "Composition Execution",
+      "responsibility": "Apply Visual Syntax, feature contracts, bounding boxes and spatial transformations."
+    },
+    {
+      "name": "VideoEditProgram Contract",
+      "responsibility": "Define the renderer-ready instructions and their provenance."
+    },
+    {
+      "name": "OpenTimelineIO Architecture",
+      "responsibility": "Represent tracks, clips, timing, transitions, gaps, audio and media references."
+    },
+    {
+      "name": "Frame-Level Execution",
+      "responsibility": "Calculate transforms, keyframes, motion, animation and easing."
+    },
+    {
+      "name": "Media Processing &amp; Rendering",
+      "responsibility": "Integrate FFmpeg, Remotion, ConsciousCuts and applicable image-processing libraries."
+    },
+    {
+      "name": "Authentic Media Preservation",
+      "responsibility": "Enforce the applicable V2 zero-AI-visual-generation doctrine and source-media restrictions."
+    },
+    {
+      "name": "Scoped Regeneration &amp; Recovery",
+      "responsibility": "Repair affected scene nodes or composition regions without independently regenerating the entire production."
+    }
+  ],
+  "dependencies": {
+    "status": "not_yet_reconciled",
+    "module_ids": []
+  },
+  "source_refs": [
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
+  ],
+  "implementation_status": "not_implemented"
+}
