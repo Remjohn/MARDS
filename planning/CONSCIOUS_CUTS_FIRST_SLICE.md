@@ -24,7 +24,7 @@ Do not attempt all video-editing features. Select one supported input type, one 
 - Module/source crosswalk approved for the exact capabilities used.
 - Kernel/plugin invocation boundary contract approved.
 - Required identity and evidence schemas validated.
-- PDO gap disposition recorded; do not implement normative preference entities from inference alone.
+- Normative preference entities are implemented only from approved sources, never from inference alone.
 
 ## Exit gates
 

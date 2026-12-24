@@ -58,7 +58,7 @@
       ],
       "acceptance_criteria": [
         "all relevant sources have paths, versions, authority and disposition",
-        "standalone PDO artifact-location question remains open; reconcile included 16 Decision Science chapters first",
+        "included 16 Decision Science chapters reconciled to module scope",
         "every revised module is mapped to original/intermediate source scope"
       ]
     },
@@ -145,7 +145,7 @@
       "title": "Multidimensional representation and decision foundation",
       "objective": "Implement typed representation and decision operations without collapsing their distinctions.",
       "owner": "Decision workstream",
-      "status": "planned_blocked_on_PDO_resolution",
+      "status": "planned",
       "module_ids": [
         "M20",
         "M02",

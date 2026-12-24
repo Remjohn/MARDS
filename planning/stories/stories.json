@@ -324,7 +324,7 @@
     {
       "story_id": "S0502",
       "epic_id": "E05",
-      "title": "Reconcile PDO and Decision Science contracts",
+      "title": "Reconcile Decision Science contracts",
       "owner_role": "Decision architect",
       "as_a": "map 16 chapters to canonical decision entities and operations",
       "so_that": "decision implementation is normatively grounded",
@@ -334,8 +334,8 @@
         {
           "id": "S0502-AC1",
           "given": "approved source and task contract",
-          "when": "reconcile pdo and decision science contracts",
-          "then": "PDO source location resolved; contract ownership/consumer matrix approved"
+          "when": "reconcile decision science contracts",
+          "then": "contract ownership/consumer matrix approved"
         }
       ],
       "source_refs": []

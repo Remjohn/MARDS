@@ -1,7 +1,26 @@
 {
   "catalogue_source": "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md",
-  "catalogue_status": "revised_six_layer_working_catalogue_not_ratified",
+  "source_snapshot": "references/source_snapshots/docs__methodology__jit_video_editing_compiler__strategy__22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md",
+  "source_section": "# 3. The revised 22 canonical modules",
+  "decision_ref": "governance/decisions/OWNER-DECISION-0001-22-module-baseline.md",
+  "catalogue_status": "owner_approved_working_baseline",
   "module_count": 22,
+  "layer_titles": {
+    "01": "Authoring: Blueprint & Intelligence Vault",
+    "02": "Compilation: Activative & Creative Compilation",
+    "03": "Runtime: Scene Execution Capsules",
+    "04": "Intelligence: Deterministic Solver & Constrained AI",
+    "05": "Execution: Scene Graph & Timeline Compiler",
+    "06": "Verification: Trust, Evaluation & Governed Evolution"
+  },
+  "baseline_approval": {
+    "status": "owner_approved",
+    "scope": "M01-M22",
+    "module_count": 22,
+    "approved_as": "owner-approved working baseline for architecture, planning and implementation",
+    "decision_source": "governance/decisions/OWNER-DECISION-0001-22-module-baseline.md (owner instruction recorded 2026-12-24)",
+    "notes": "Module boundaries may still be refined through explicit, traceable change control. Module-level specifications, dependencies, interfaces, implementation and acceptance criteria remain subject to their own evidence and acceptance gates. M23/M24 are not in current scope."
+  },
   "modules": [
     {
       "module_id": "M01",
@@ -180,7 +199,14 @@
       }
     }
   ],
-  "dependency_status": "pending_original_intermediate_reconciliation",
-  "pdo_status": "decision_science_16_chapters_included; exact_standalone_draft_filename_not_found",
-  "module20_status": "module_20_definition_in_22_module_proposal; separate_v0_1_0_candidate_not_embedded_in_archive_and_not_currently_verifiable"
+  "status_distinctions": {
+    "catalogue_baseline_approval": "owner_approved_working_baseline",
+    "module_definition_completeness": "pending_per_module_source_reconciliation",
+    "dependency_reconciliation": "pending_original_intermediate_reconciliation",
+    "contract_ontology_approval": "pending_individual_review",
+    "implementation_status": "not_implemented",
+    "independent_verification": "pending",
+    "production_readiness": "not_assessed"
+  },
+  "dependency_status": "pending_original_intermediate_reconciliation"
 }

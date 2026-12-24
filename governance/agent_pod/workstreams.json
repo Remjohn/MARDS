@@ -47,12 +47,14 @@
       "deliverables": [
         "original/intermediate/revised crosswalk",
         "module responsibility and ownership",
-        "module dependency DAG"
+        "module dependency DAG",
+        "capability-ownership audit (Data/Experiment Readiness and Model Adaptation/Optimization crosswalks) — required before final ownership and implementation-wave approval"
       ],
       "acceptance": [
         "22 modules retained or disposition justified",
         "no duplicate shared capabilities",
-        "inputs/outputs/owner/consumers identified"
+        "inputs/outputs/owner/consumers identified",
+        "capability-ownership audit completed and findings recorded"
       ]
     },
     {
@@ -143,7 +145,7 @@
       "acceptance": [
         "non-numeric representations retained",
         "feasibility separated from preference optimization",
-        "standalone PDO artifact-location question explicitly tracked; included Decision Science sources are available"
+        "included Decision Science sources are available"
       ]
     },
     {

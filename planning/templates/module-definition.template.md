@@ -3,6 +3,7 @@
 - **Layer:**
 - **Accountable owner:**
 - **Status:**
+- **Baseline:** Owner-approved 22-module working baseline (M01–M22). This module's specification, dependencies and implementation remain subject to their own evidence and acceptance gates.
 - **Authoritative sources:**
 - **Legacy assets to inspect:**
 

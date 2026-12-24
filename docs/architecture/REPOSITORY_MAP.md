@@ -9,7 +9,7 @@
 - `algorithms/`: reusable deterministic or bounded specialist algorithms.
 - `workflows/`: executable procedures composing plugins and algorithms.
 - `planning/`: module crosswalks, dependency DAGs, epics, stories and work packets.
-- `governance/`: source authority, POD roles, skills and quality gates.
+- `governance/`: source authority, POD roles, skills, quality gates and the [22-module baseline decision](../../governance/decisions/OWNER-DECISION-0001-22-module-baseline.md).
 - `references/`: selected immutable source snapshots and complete source path index.
 - `tests/`: unit, contract, integration, benchmark and end-to-end evidence.
 

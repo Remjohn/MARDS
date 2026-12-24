@@ -5,7 +5,7 @@
     "id": "04",
     "name": "Intelligence"
   },
-  "status": "candidate_slice_available_review_required",
+  "status": "planned_source_reconciliation_required",
   "responsibilities": [
     {
       "name": "Decision Classification",
@@ -45,39 +45,7 @@
     "module_ids": []
   },
   "source_refs": [
-    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md",
-    "references/decision_ontology/PREFERENCE_AND_DECISION_ONTOLOGY_SPECIFICATION_DRAFT.md",
-    "references/module20_candidate/source/mdrds_module20/README.md",
-    "references/module20_candidate/REVIEW_NOTES.md"
+    "docs/methodology/jit_video_editing_compiler/strategy/22_MODULE_ARCHITECTURE_KNOWLEDGE_SYSTEM_PROPOSAL.md"
   ],
-  "implementation_status": "candidate_slice_available_not_integrated",
-  "candidate_slice": {
-    "version": "0.1.0",
-    "status": "reviewed_candidate_not_production_approved",
-    "implemented_scope": [
-      "typed_representation_and_evidence_contracts",
-      "measurement_and_uncertainty_contracts",
-      "preference_contracts",
-      "decision_method_specification",
-      "constraint_and_candidate_contracts",
-      "deterministic_feasibility_gate"
-    ],
-    "not_implemented_scope": [
-      "calibration",
-      "selection_and_ranking",
-      "optimization",
-      "dependency_aware_scheduling",
-      "adaptation",
-      "decision_receipts",
-      "persistence",
-      "workflow_orchestration",
-      "model_routing"
-    ],
-    "verification": {
-      "pytest_direct_run": "32_passed",
-      "supplied_test_report": "28_passed",
-      "json_schemas_valid": 38,
-      "static_compile": "passed"
-    }
-  }
+  "implementation_status": "not_implemented"
 }

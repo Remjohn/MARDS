@@ -1,5 +1,20 @@
 # MARDS Contribution and Agent Rules
 
+## Programme baseline
+- The **22-module catalogue (M01–M22) is the owner-approved working baseline** for MARDS. It is the current scope for architecture, planning and implementation.
+- **M23/M24 are not in current scope.** Do not create them.
+- Module boundaries may still be refined through explicit, traceable change control.
+- Approval of the baseline does **not** imply that every module specification, dependency, interface, implementation or acceptance criterion is complete. Track these statuses separately:
+  - Catalogue baseline approval: **owner-approved**
+  - Module-definition completeness: pending per-module reconciliation
+  - Dependency reconciliation: pending
+  - Contract/ontology approval: pending individual review
+  - Implementation status: not implemented
+  - Independent verification: pending
+  - Production readiness: not assessed
+- Do **not** use a general "unratified" or "not ratified" label for the 22-module catalogue. Genuine pending approvals for individual contracts, ontologies, interfaces, policies, registries and implementation decisions remain valid.
+- See `governance/decisions/OWNER-DECISION-0001-22-module-baseline.md` for the full decision record.
+
 ## Authority
 - Follow approved source authority, module manifests, contracts and ADRs.
 - Cite exact source paths and section headings for source-derived requirements.
